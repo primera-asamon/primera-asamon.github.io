@@ -250,7 +250,7 @@
 
     /* メインイメージ */
     .page_lead {
-        padding: 6px 0 6px 8px;
+        padding: 6px 14px 6px 8px;
         border-bottom: #aaa solid 2px;
         background: #fff;
         text-align: left;
