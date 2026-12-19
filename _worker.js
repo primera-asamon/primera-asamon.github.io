@@ -11,7 +11,7 @@ export default {
     const testCountry = request.headers.get("X-Test-Country") || country;
 
     // 「日本（JP）ではない」かつ「検索クローラーでもない」場合は空の404を返す
-    if (country && country !== "JP" && !isSearchBot) {
+    if (testcountry && testcountry !== "JP" && !isSearchBot) {
       return new Response(null, { status: 404 });
     }
 
